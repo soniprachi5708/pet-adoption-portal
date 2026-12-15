@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_URL = 'https://pet-adoption-portal-ho51.onrender.com';
+const API_URL = 'https://pet-adoption-portal-ho51.onrender.com/api';
 
 function App() {
   const [page, setPage] = useState('home');
